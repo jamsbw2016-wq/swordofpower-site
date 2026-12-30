@@ -7,3 +7,5 @@ venv/
 .DS_Store
 .idea/
 .vscode/
+static-site/
+swordofpower-site-hostgator.zip

@@ -72,3 +72,19 @@ Notas:
   após esse período pode demorar ~30–60s para acordar. É esperado.
 - `healthCheckPath: /` já está definido no `render.yaml`.
 - Cada novo `push` na branch principal gera um novo deploy.
+
+## Hospedagem na HostGator (cPanel compartilhado)
+
+Hospedagem compartilhada **não roda Flask/Python** — use a versão estática:
+
+```bash
+python scripts/export_static.py   # gera static-site/ e swordofpower-site-hostgator.zip
+```
+
+1. Ative o SSL grátis: cPanel → **SSL/TLS Status → Run AutoSSL** (o `.htaccess`
+   gerado força HTTPS; se der erro de certificado, aguarde/conclua o AutoSSL).
+2. cPanel → **Gerenciador de Arquivos → `public_html`** (se o domínio for
+   adicional, crie-o antes em **Domínios → Domínios Adicionais**).
+3. Envie `swordofpower-site-hostgator.zip`, clique em **Extrair** e verifique
+   se `index.html` ficou na raiz de `public_html` (não dentro de uma subpasta).
+4. Acesse o domínio e confira `/`, `/privacidade/` e `/termos/`.
