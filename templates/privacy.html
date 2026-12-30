@@ -1,0 +1,95 @@
+{% extends "base.html" %}
+{% block main_class %}narrow legal{% endblock %}
+{% block content %}
+<h1>Política de Privacidade</h1>
+<p class="muted">Última atualização: {{ site.updated_at }}</p>
+
+<section class="card">
+  <p>
+    Esta política explica como o {{ site.game_name }} trata dados pessoais, em conformidade com a
+    Lei Geral de Proteção de Dados Pessoais (LGPD, Lei nº 13.709/2018). Ao jogar, você declara
+    que leu esta política.
+  </p>
+</section>
+
+<h2>1. Controlador dos dados</h2>
+<p>
+  Responsável: {{ site.controller }}
+  Contato: <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>.
+</p>
+
+<h2>2. Dados que podemos tratar</h2>
+<table>
+  <tr><th>Categoria</th><th>Exemplos</th></tr>
+  <tr><td>Dados da conta TikTok</td><td>Identificador do usuário fornecido pela plataforma, nome de exibição e foto, somente se o TikTok os disponibilizar ao jogo.</td></tr>
+  <tr><td>Dados de jogo</td><td>Pontuação, progresso, conquistas e estatísticas de partidas.</td></tr>
+  <tr><td>Dados técnicos</td><td>Tipo de navegador e dispositivo, idioma, data e hora de acesso e endereço IP, registrados nos logs do servidor.</td></tr>
+</table>
+
+<h2>3. Finalidades e bases legais</h2>
+<table>
+  <tr><th>Finalidade</th><th>Base legal (LGPD)</th></tr>
+  <tr><td>Permitir o funcionamento do jogo e salvar progresso</td><td>Execução de contrato ou de procedimentos preliminares (art. 7º, V)</td></tr>
+  <tr><td>Exibir rankings e conquistas</td><td>Consentimento (art. 7º, I), revogável a qualquer momento</td></tr>
+  <tr><td>Segurança, prevenção de fraudes e manutenção</td><td>Legítimo interesse (art. 7º, IX), com análise de impacto sobre o titular</td></tr>
+  <tr><td>Cumprimento de obrigações legais, se houver</td><td>Cumprimento de obrigação legal (art. 7º, II)</td></tr>
+</table>
+<p>Os dados são usados somente para as finalidades acima. Não vendemos dados pessoais.</p>
+
+<h2>4. Compartilhamento</h2>
+<p>
+  Os dados podem ser compartilhados com: (a) a plataforma TikTok, conforme as regras dela;
+  (b) fornecedores de hospedagem e infraestrutura, que atuam sob nossas instruções;
+  (c) autoridades, quando houver ordem legal.
+</p>
+
+<h2>5. Crianças e adolescentes</h2>
+<p>
+  O tratamento de dados de crianças e adolescentes segue o art. 14 da LGPD e o Estatuto da Criança e do Adolescente.
+  Dados de menores de 12 anos só são tratados com consentimento específico e em destaque de pelo menos um dos pais ou responsável legal.
+  Adolescentes entre 12 e 18 anos devem ter o consentimento de um responsável quando a lei exigir.
+  Se você é responsável por um menor e quer saber quais dados foram coletados, ou pedir a exclusão, use o contato do encarregado.
+</p>
+
+<h2>6. Armazenamento e segurança</h2>
+<p>
+  Adotamos medidas técnicas e administrativas para proteger os dados contra acesso não autorizado, perda e uso indevido,
+  como conexões criptografadas (HTTPS) e acesso restrito à infraestrutura.
+  Os dados são mantidos pelo tempo necessário às finalidades informadas ou até que você solicite a exclusão,
+  salvo quando a lei exigir a guarda por mais tempo.
+</p>
+
+<h2>7. Seus direitos (art. 18 da LGPD)</h2>
+<p>Você pode solicitar a qualquer momento:</p>
+<ul>
+  <li>confirmação da existência de tratamento e acesso aos seus dados;</li>
+  <li>correção de dados incompletos, inexatos ou desatualizados;</li>
+  <li>anonimização, bloqueio ou eliminação de dados desnecessários ou tratados em desconformidade;</li>
+  <li>portabilidade dos dados a outro fornecedor, nos termos da regulamentação;</li>
+  <li>informação sobre as entidades com as quais compartilhamos seus dados;</li>
+  <li>revogação do consentimento, sem prejuízo da licitude do tratamento anterior.</li>
+</ul>
+<p>
+  Para exercer seus direitos, envie um e-mail para <a href="mailto:{{ site.dpo_email }}">{{ site.dpo_email }}</a>.
+  Podemos pedir informações para confirmar sua identidade. Responderemos no prazo previsto na LGPD.
+</p>
+
+<h2>8. Encarregado (DPO)</h2>
+<p>Encarregado pelo tratamento de dados: <a href="mailto:{{ site.dpo_email }}">{{ site.dpo_email }}</a>.</p>
+
+<h2>9. Cookies e tecnologias semelhantes</h2>
+<p>
+  Usamos apenas cookies e tecnologias estritamente necessários ao funcionamento do site, do jogo
+  e da hospedagem. Não utilizamos cookies de analytics ou de publicidade neste site. Caso isso mude,
+  esta política será atualizada antes da ativação dessas tecnologias.
+</p>
+
+<h2>10. Alterações desta política</h2>
+<p>Podemos atualizar esta política. A versão vigente sempre estará disponível nesta página, com a data da última atualização.</p>
+
+<h2>11. Reclamações</h2>
+<p>
+  Caso não fiquemos satisfeitos com a resposta, você pode apresentar reclamação à
+  Autoridade Nacional de Proteção de Dados (ANPD), em <a href="https://www.gov.br/anpd" target="_blank" rel="noopener">gov.br/anpd</a>.
+</p>
+{% endblock %}

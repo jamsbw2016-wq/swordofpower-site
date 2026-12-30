@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <img class="hero-icon" src="{{ url_for('static', filename='icon.png') }}" alt="Personagem empunhando uma espada">
+  <div><span class="badge">Minijogo web · Direto no navegador</span></div>
+  <h1>Sword<span class="grad">Of</span>Power</h1>
+  <p class="tagline">{{ site.tagline }}</p>
+  <div class="hero-actions">
+    <a class="btn" href="{{ site.game_url }}" target="_blank" rel="noopener">Empunhar a espada e jogar</a>
+    <a class="btn btn-ghost" href="#como-jogar">Como jogar</a>
+  </div>
+  <p class="hero-note">Sem instalação · Partidas rápidas · Grátis</p>
+</section>
+
+<section aria-labelledby="titulo-sobre">
+  <h2 class="section-title reveal" id="titulo-sobre">Sobre o jogo</h2>
+  <p class="section-sub reveal">
+    {{ site.game_name }} é um minijogo web criado para o TikTok, inspirado em jogos de batalha
+    e progressão de herói: partidas curtas, controles simples e desafios para testar seu poder
+    e compartilhar suas conquistas.
+  </p>
+</section>
+
+<section aria-labelledby="titulo-destaques">
+  <h2 class="section-title reveal" id="titulo-destaques">Destaques</h2>
+  <div class="grid">
+    <article class="feature reveal">
+      <div class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg>
+      </div>
+      <h3>Partidas rápidas</h3>
+      <p>Ação direta em poucos minutos — perfeita para jogar a qualquer hora, sem compromisso.</p>
+    </article>
+
+    <article class="feature reveal">
+      <div class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>
+      </div>
+      <h3>Jogo no navegador</h3>
+      <p>Nada de instalar ou baixar arquivos: abra, toque em jogar e entre na batalha na hora.</p>
+    </article>
+
+    <article class="feature reveal">
+      <div class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M4 20 14.5 9.5M17 3l4 4L9 19l-5 1 1-5L17 3z"/></svg>
+      </div>
+      <h3>Desafios com a sua espada</h3>
+      <p>Enfrente inimigos, suba de nível e supere seus limites partida após partida.</p>
+    </article>
+
+    <article class="feature reveal">
+      <div class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4a2 2 0 0 0 2 4h1M17 6h3a2 2 0 0 1-2 4h-1"/></svg>
+      </div>
+      <h3>Compartilhe conquistas</h3>
+      <p>Mostre sua pontuação e seu progresso para os amigos e prove quem manda na arena.</p>
+    </article>
+  </div>
+</section>
+
+<section id="como-jogar" aria-labelledby="titulo-como-jogar">
+  <h2 class="section-title reveal" id="titulo-como-jogar">Como jogar</h2>
+  <p class="section-sub reveal">Em três passos você já está na batalha:</p>
+  <div class="steps">
+    <div class="step reveal">
+      <h3>Entre no jogo</h3>
+      <p>Toque em “Empunhar a espada e jogar” e acesse o {{ site.game_name }} pelo link oficial.</p>
+    </div>
+    <div class="step reveal">
+      <h3>Enfrente os inimigos</h3>
+      <p>Use sua espada nas partidas rápidas e teste suas habilidades contra cada desafio.</p>
+    </div>
+    <div class="step reveal">
+      <h3>Evolua e vença</h3>
+      <p>Suba de nível, acumule conquistas e compartilhe o seu poder.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta-final reveal" aria-labelledby="titulo-cta">
+  <h2 id="titulo-cta">Sua espada está esperando</h2>
+  <p class="muted">Entre agora, enfrente seus primeiros inimigos e prove seu poder.</p>
+  <p><a class="btn" href="{{ site.game_url }}" target="_blank" rel="noopener">Jogar agora — grátis</a></p>
+  <p class="muted">
+    Ao jogar, você concorda com a <a href="{{ url_for('privacy') }}">Política de Privacidade</a>
+    e com os <a href="{{ url_for('terms') }}">Termos de Serviço</a>.
+  </p>
+</section>
+{% endblock %}

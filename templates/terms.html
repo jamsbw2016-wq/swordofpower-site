@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% block main_class %}narrow legal{% endblock %}
+{% block content %}
+<h1>Termos de Serviço</h1>
+<p class="muted">Última atualização: {{ site.updated_at }}</p>
+
+<h2>1. Aceitação</h2>
+<p>
+  Ao acessar ou jogar o {{ site.game_name }}, você concorda com estes Termos de Serviço.
+  Se não concordar, não utilize o jogo.
+</p>
+
+<h2>2. Sobre o serviço</h2>
+<p>
+  O {{ site.game_name }} é um minijogo web gratuito, disponibilizado para uso pessoal e não comercial.
+  Podemos alterar, suspender ou descontinuar funcionalidades a qualquer momento, com aviso razoável quando possível.
+</p>
+
+<h2>3. Plataforma TikTok</h2>
+<p>
+  Quando o jogo for acessado por meio do TikTok, também se aplicam os termos e políticas da própria plataforma.
+  Em caso de conflito sobre o acesso à conta, prevalecem as regras do TikTok.
+</p>
+
+<h2>4. Requisitos e conta</h2>
+<p>
+  Você deve ter a idade mínima exigida pela plataforma e pela legislação. Menores devem jogar com a supervisão de um responsável.
+  Você é responsável pelo uso da sua conta e pelas atividades realizadas nela.
+</p>
+
+<h2>5. Regras de conduta</h2>
+<p>É proibido:</p>
+<ul>
+  <li>usar trapaças, bots, scripts, automação ou qualquer meio para obter vantagem indevida;</li>
+  <li>explorar falhas (bugs) para ganhar pontos ou recompensas;</li>
+  <li>copiar, decompilar, fazer engenharia reversa ou tentar extrair o código do jogo;</li>
+  <li>sobrecarregar, invadir ou interferir no funcionamento do serviço;</li>
+  <li>assediar, ofender ou publicar conteúdo ilegal, discriminatório ou impróprio em nomes e interações;</li>
+  <li>usar o jogo ou sua marca para fins comerciais sem autorização prévia por escrito.</li>
+</ul>
+<p>Podemos suspender ou encerrar contas que violem estas regras, sem prejuízo de outras medidas legais.</p>
+
+<h2>6. Propriedade intelectual</h2>
+<p>
+  Todo o conteúdo do jogo, incluindo código, arte, personagens, textos, sons, marca e nome {{ site.game_name }},
+  pertence ao responsável ou a seus licenciadores e é protegido pela legislação de propriedade intelectual.
+  Concedemos a você uma licença pessoal, limitada, não exclusiva e revogável para jogar.
+</p>
+
+<h2>7. Conteúdo do usuário</h2>
+<p>
+  Nomes, pontuações e outras informações que você envia ao jogo permanecem de sua titularidade.
+  Ao enviá-los, você nos autoriza a usá-los apenas para exibir rankings, conquistas e o funcionamento do serviço.
+</p>
+
+<h2>8. Disponibilidade e garantias</h2>
+<p>
+  O serviço é oferecido "como está" e "conforme disponível". Não garantimos funcionamento ininterrupto,
+  ausência de erros ou compatibilidade com todos os dispositivos e navegadores.
+</p>
+
+<h2>9. Limitação de responsabilidade</h2>
+<p>
+  Na extensão permitida pela lei, não nos responsabilizamos por perdas indiretas, lucros cessantes ou danos decorrentes
+  do uso ou da impossibilidade de uso do jogo. Esta limitação não afasta direitos garantidos ao consumidor pelo
+  Código de Defesa do Consumidor (Lei nº 8.078/1990), quando aplicável.
+</p>
+
+<h2>10. Encerramento</h2>
+<p>
+  Você pode deixar de jogar a qualquer momento. Podemos encerrar ou restringir o acesso em caso de violação destes termos.
+</p>
+
+<h2>11. Alterações dos termos</h2>
+<p>
+  Podemos atualizar estes termos. Alterações relevantes serão publicadas nesta página com nova data.
+  O uso contínuo do jogo após a publicação indica sua concordância com a versão atualizada.
+</p>
+
+<h2>12. Lei aplicável e foro</h2>
+<p>
+  Estes termos são regidos pelas leis da República Federativa do Brasil. Fica eleito o foro da comarca de {{ site.forum }},
+  ressalvado o direito do consumidor de propor ações em seu domicílio, conforme o Código de Defesa do Consumidor.
+</p>
+
+<h2>13. Contato</h2>
+<p>Dúvidas sobre estes termos: <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>.</p>
+{% endblock %}
